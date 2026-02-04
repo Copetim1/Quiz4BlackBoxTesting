@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/Users/timth/Projects/Quiz4BlackBoxTesting/_deps/catch2-subbuild/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

@@ -1,4 +1,6 @@
 #include "GatorBST.h"
+#include <optional>
+using namespace std;
 
 GatorBST::GatorBST() {
     root = nullptr;
@@ -15,26 +17,26 @@ bool GatorBST::Insert(const int ufid, const string &name) {
     return false;
 }
 
-optional<string_view> GatorBST::SearchID(const int ufid) {
-    return nullopt;
-}
+// optional<string_view> GatorBST::SearchID(const int ufid) {
+//     return nullopt;
+// }
 
 vector<int> GatorBST::SearchName(const string &name) {
     return {};
 }
 
-bool GatorBST::Remove(int ufid) {
+ bool GatorBST::Remove(int ufid) {
     return false;
 }
 
-vector<Node *> GatorBST::TraversePreorder() {
+ vector<Node *> GatorBST::TraversePreorder() {
     return {};
 }
 
-vector<Node *> GatorBST::TraverseInorder() {
+ vector<Node *> GatorBST::TraverseInorder() {
     return {};
 }
 
-vector<Node *> GatorBST::TraversePostorder() {
+ vector<Node *> GatorBST::TraversePostorder() {
     return {};
 }

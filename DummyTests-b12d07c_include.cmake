@@ -1,0 +1,5 @@
+if(EXISTS "/Users/timth/Projects/Quiz4BlackBoxTesting/DummyTests-b12d07c_tests.cmake")
+  include("/Users/timth/Projects/Quiz4BlackBoxTesting/DummyTests-b12d07c_tests.cmake")
+else()
+  add_test(DummyTests_NOT_BUILT-b12d07c DummyTests_NOT_BUILT-b12d07c)
+endif()
